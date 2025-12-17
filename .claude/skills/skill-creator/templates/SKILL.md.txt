@@ -1,0 +1,16 @@
+---
+name: {{SKILL_NAME}}
+description: {{SKILL_DESCRIPTION}}
+---
+
+# {{SKILL_TITLE}}
+
+{{SKILL_INTRODUCTION}}
+
+## Instructions
+
+{{SKILL_INSTRUCTIONS}}
+
+## Examples
+
+{{SKILL_EXAMPLES}}
